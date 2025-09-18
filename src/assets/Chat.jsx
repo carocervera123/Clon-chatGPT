@@ -1,4 +1,3 @@
-// src/components/Chat.jsx
 import React, { useState, useEffect } from 'react';
 import { useChat } from '../context/ChatContext.jsx';
 import useOllama from '../Api/useOllama.js';
